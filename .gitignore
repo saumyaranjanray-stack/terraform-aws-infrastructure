@@ -1,0 +1,22 @@
+# Terraform provider downloads
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Local Terraform variable files
+*.tfvars
+
+# Terraform plan files
+*.tfplan
+
+# AWS credentials and private keys
+.aws/
+*.pem
+*.pfx
+*.p12
+.env
+
+# Terraform crash logs
+crash.log
