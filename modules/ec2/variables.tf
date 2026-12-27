@@ -22,3 +22,8 @@ variable "instance_name" {
   description = "Name tag for the instance"
   type        = string
 }
+variable "iam_instance_profile" {
+  description = "IAM instance profile attached to EC2"
+  type        = string
+  default     = null
+}

@@ -4,6 +4,7 @@ resource "aws_instance" "this" {
   subnet_id                   = var.subnet_id
   vpc_security_group_ids      = var.security_group_ids
   associate_public_ip_address = false
+  iam_instance_profile        = var.iam_instance_profile
 
   tags = {
     Name = var.instance_name
